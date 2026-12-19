@@ -1,0 +1,5 @@
+PASS: module Java/native entries and all six scopes
+PASS: upstream model catalog, FOSS/Play flavors, version, root module packaging
+PASS: fork stability switches and test files present
+PASS: XML parses, no duplicate XML entries, checked Kotlin resource references resolve
+NOTE: no Kotlin/NDK compilation, emulator/device test, or APK signing performed.
